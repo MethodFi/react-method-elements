@@ -1,9 +1,12 @@
 # react-method-elements
 
+> [!WARNING]
+> **Deprecated** — Use [`@methodfi/opal-react`](https://docs.methodfi.com/opal/quickstart) instead ([Opal docs](https://docs.methodfi.com/opal/overview)).
+
 [![NPM](https://img.shields.io/npm/v/react-method-elements.svg)](https://www.npmjs.com/package/react-method-elements)
 
 ## Introduction
-Official react components for Method. See [Method Elements reference](https://docs.methodfi.com/api/elements/intro)
+Official react components for Method. See [Method Elements reference](https://docs.methodfi.com/elements/overview)
 to learn more.
 
 ## Install
